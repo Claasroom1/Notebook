@@ -34,4 +34,33 @@ for (const k of Object.keys(B)) {
 nachDemZeichnen.push(() => {
   document.querySelectorAll('button').forEach(b => { for (const n of b.childNodes) if (n.nodeType === 3 && n.nodeValue.includes('📋 Stunde & Rückmeldung')) n.nodeValue = n.nodeValue.replace('📋 Stunde & Rückmeldung', '📝 Mitschrift & Lernen'); });
 });
+
+// ---------- 📏 Maße beim Aufziehen: Dreieck, Rechteck, Trapez, Parallelogramm, Raute ----------
+// Solange eine Form aufgezogen wird, steht an jeder Seite ihre Länge in cm (wie beim Lineal bzw. bei der Strecke) –
+// so lassen sich Figuren mit vorgegebenen Maßen zeichnen. Nach dem Loslassen verschwinden die Zahlen wieder (keine Lösung bleibt stehen).
+{
+  const FORMEN = /^(dreieck|rechteck|trapez|parallelogramm|raute)$/, kaesten = [];
+  document.head.append(Object.assign(document.createElement('style'), { textContent:
+    '.live-mass{position:fixed;z-index:25;pointer-events:none;transform:translate(-50%,-50%);padding:2px 8px;border-radius:8px;background:rgba(255,255,255,.92);color:#1d4ed8;font:700 17px "Segoe UI",system-ui,sans-serif;white-space:nowrap;box-shadow:0 1px 4px rgba(0,0,0,.18)}' }));
+  const kasten = i => kaesten[i] || (kaesten[i] = document.body.appendChild(Object.assign(document.createElement('div'), { className: 'live-mass' })));
+  const weg = () => kaesten.forEach(k => { k.style.display = 'none'; });
+  const tick = () => {
+    const L = T.live;
+    if (!L || L.t !== 's' || !FORMEN.test(L.fz || '') || !L.p || L.p.length < 3 || !T.S || !T.S.board) weg();
+    else {
+      const v = T.page().view, P = L.p, n = P.length, mx = P.reduce((s, q) => s + q[0], 0) / n, my = P.reduce((s, q) => s + q[1], 0) / n;
+      for (let i = 0; i < n; i++) {
+        const a = P[i], b = P[(i + 1) % n], len = Math.hypot(b[0] - a[0], b[1] - a[1]) / T.CM, k = kasten(i);
+        if (len < 0.2) { k.style.display = 'none'; continue; }
+        let nx = -(b[1] - a[1]), ny = b[0] - a[0]; const l = Math.hypot(nx, ny) || 1; nx /= l; ny /= l;
+        const cx = (a[0] + b[0]) / 2, cy = (a[1] + b[1]) / 2; if ((cx - mx) * nx + (cy - my) * ny < 0) { nx = -nx; ny = -ny; } /* nach außen */
+        const sx = cx * v.z + v.x + T.ox + nx * 26, sy = cy * v.z + v.y + ny * 22;
+        k.textContent = T.zahl(len, 1) + ' cm'; k.style.left = sx + 'px'; k.style.top = sy + 'px'; k.style.display = 'block';
+      }
+      for (let i = n; i < kaesten.length; i++) kaesten[i].style.display = 'none';
+    }
+    requestAnimationFrame(tick);
+  };
+  requestAnimationFrame(tick);
+}
 })();

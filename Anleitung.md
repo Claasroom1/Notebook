@@ -23,10 +23,11 @@ Eine digitale Tafel zum Schreiben, Zeichnen, Messen und Üben – gemacht fürs 
 
 ## Formen und Messen
 
-- **Formen** (Werkzeugleiste): Linie, Strecke, Winkel, Rechteck, Dreieck, Trapez, Kreis, 3D-Körper … aufziehen. Ecken lassen sich danach ziehen.
+- **Formen** (Werkzeugleiste): Linie, Strecke, Winkel, Rechteck, Dreieck, Trapez, Kreis, 3D-Körper … aufziehen. Ecken lassen sich danach ziehen. **Beim Aufziehen** stehen die Längen in cm an den Seiten (beim Kreis der Radius) – so kannst du Figuren mit vorgegebenen Maßen zeichnen. Nach dem Loslassen verschwinden die Zahlen wieder.
 - **Werkzeuge:** Lineal, Geodreieck, Winkelmesser und Zirkel. Mit dem Stift an der Kante entlang zeichnen – die Linie wird genau. Beim Zeichnen am Werkzeug siehst du die Länge bzw. den Winkel, wie auf einem echten Geodreieck.
 - **📏 Bemaßung** (Form antippen): **📐 Winkel** zeigt die Winkelbögen (ohne Gradzahl), **🧮 Formeln** die passende Formel (z. B. A = a · b). Messen und rechnen musst du selbst!
 - **3D-Körper:** Kantenlängen stellst du selbst ein (✏️ Bearbeiten). Volumen und Oberfläche rechnest du aus.
+- **🦋 Achsensymmetrie** (Einfügen › ➗ Mathe): **🎬 Animation** – schau zu, wie eine Figur an der Achse gefaltet und Punkt für Punkt gespiegelt wird (Senkrechte zur Achse, gleicher Abstand). Dazu **Erklärtafeln** und **Übungen** auf Karopapier: Spiegelbild mit dem Stift einzeichnen, dann **👁 Lösung** antippen und vergleichen.
 
 ## Mitschrift, Stundenplan, Hausaufgaben
 
