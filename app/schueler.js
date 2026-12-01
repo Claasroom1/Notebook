@@ -94,14 +94,14 @@
   });
 
   // ---------- 📱 Werkzeugleiste fürs iPad: kein 🖱 PC-Feld; „T Text“ steht direkt neben dem Stift ----------
-  const pcAus = () => { const a = Array.isArray(T.opts.leisteAus) ? T.opts.leisteAus : []; if (a.includes('pc')) return false; T.opts.leisteAus = a.concat('pc'); return true; };
+  const pcAus = () => { const a = Array.isArray(T.opts.leisteAus) ? T.opts.leisteAus : ['wischen', 'aufgaben', 'favoriten']; /* Standard der neuen Leiste */ if (a.includes('pc')) return false; T.opts.leisteAus = a.concat('pc'); return true; };
   if (pcAus() && T.buildToolbar) { T.saveOpts && T.saveOpts(); T.buildToolbar(); }
   nachDemZeichnen.push(() => {
     if (pcAus() && T.buildToolbar) { T.saveOpts && T.saveOpts(); T.buildToolbar(); return; } /* z. B. nach „↺ Standard“ */
     document.body.classList.remove('pcAuf');
     const s = document.getElementById('t_stift'), t = document.getElementById('t_text');
     if (s && t && s.nextElementSibling !== t) { t.classList.remove('pc-tool'); s.after(t); }
-    document.querySelectorAll('.leiste-anpassen .la-chip, .leiste-anpassen > button').forEach(c => { if (c.textContent.includes('PC: Verschieben')) c.remove(); });
+    document.querySelectorAll('.leiste-anpassen .la-chip, .leiste-anpassen > button').forEach(c => { if (/PC: Verschieben|Tafel verschieben/.test(c.textContent)) c.remove(); });
     document.querySelectorAll('.leiste-anpassen').forEach(r => { if (r.children.length === 1 && r.textContent.trim() === 'Ausgeblendet:') r.remove(); });
   });
 
@@ -126,6 +126,7 @@
     ['Tipp: Mit gewählter Lehrkraft werden die Einstellungen in ihrem Ordner gespeichert.', 'Tipp: Nach dem Anmelden werden die Einstellungen im eigenen Ordner gespeichert.'],
     [' Handballen: wegwischen.', ''],
     ['☝ Finger & Board', '☝ Finger & Bedienung'],
+    [' Finger & Board', ' Finger & Bedienung'],
     ['(Board unterscheidet nicht)', '(Gerät unterscheidet nicht)'],
     ['Ablageordner › Lehrkraft › Klasse', 'Ablageordner › Name › Klasse'],
     ['Tafeln dieser Lehrkraft erst', 'Tafeln dieser Person erst'],

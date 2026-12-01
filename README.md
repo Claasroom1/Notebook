@@ -23,7 +23,7 @@ Bedienung: [Anleitung.md](Anleitung.md)
 
 ## Technik: Schüler-Schalter
 
-Alle Dateien in `app/` stammen unverändert aus der Lehrkräfte-Version. Nur `app/schueler.js` (setzt `T.SCHUELER = true`, blendet die errechneten Werte aus, entfernt Board-/PC-Optionen – Handballen, Bildschirmtastatur, Stift-Test, Pult-Seite, 🖱 PC-Feld –, stellt „T Text“ neben den Stift und formuliert die Oberflächentexte aus Schülersicht um) wird zusätzlich als letztes Skript in `Tafel.html` geladen. Für ein Update die `app/`-Dateien der Lehrkräfte-Version neu kopieren, `schueler.js` und die Zeile in `Tafel.html` behalten, in `sw.js` die Dateiliste übernehmen (mit `./app/schueler.js`) und `VERSION` erhöhen.
+Alle Dateien in `app/` stammen aus der Lehrkräfte-Version (neue Oberfläche: `bedienung.js`, `bedienung.css`, `symbole.js`, `vorhang.js`). Nur `app/schueler.js` (setzt `T.SCHUELER = true`, blendet die errechneten Werte aus, entfernt Board-/PC-Optionen – Handballen, Bildschirmtastatur, Stift-Test, Pult-Seite, 🖱 PC-Feld –, stellt „T Text“ neben den Stift und formuliert die Oberflächentexte aus Schülersicht um) wird zusätzlich als letztes Skript in `Tafel.html` geladen. Für ein Update die `app/`-Dateien der Lehrkräfte-Version neu kopieren, `schueler.js` und die Zeile in `Tafel.html` behalten, in `sw.js` die Dateiliste übernehmen (mit `./app/schueler.js`) und `VERSION` erhöhen.
 
 ## Eine einzige HTML-Datei bauen (optional)
 
