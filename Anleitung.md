@@ -22,13 +22,17 @@ Die Tafel sieht neu aus. Alles, was es vorher gab, ist noch da – deine Tafeln,
 | Lineal, Geodreieck, Winkelmesser, Zirkel | **Messen** |
 | Timer, Würfel, Namen ziehen, Glücksrad … | **Klasse** |
 | Seite löschen, duplizieren, umsortieren | Dock: Pfeil im Seitenfeld · Randleiste: Seitenleiste antippen, sie wird groß |
-| Hintergrund (kariert, liniert …) | Seitenzahl mit der Farbpalette antippen |
-| Speichern | **☰** oben links oder **⋯ › Speichern als …** |
-| Import / Export, Video, Vollbild, Einstellungen, Hilfe | **⋯** oben rechts |
+| Blättern, Hintergrund (kariert, liniert …), alle Seiten | Seitenzahl unten links antippen – eine Leiste öffnet sich |
+| Speichern | **☰** oben links |
+| Import / Export (als Bild, PDF, Datei) | **Import / Export** oben rechts (Kästchen mit Pfeil) |
+| Video und Aufnahme | **▶ Präsentieren** oben rechts |
+| Hausaufgaben und Notizen | Reiter **Hausaufgaben** am rechten Rand |
+| Vollbild | eigener Knopf oben rechts (neben ⋯) |
+| Einstellungen, Hilfe | **⋯** oben rechts |
 | Aufgaben, Wischen, Favoriten als eigene Knöpfe | ausgeblendet – lange auf die Leiste drücken und wieder einblenden |
 
 - **Suchen** (Lupe oben rechts) findet Vorlagen, Aufgaben, Werkzeuge und Einstellungen.
-- **Schloss** neben der Prozentzahl: Die Tafel lässt sich dann nicht mehr verschieben oder zoomen. Nochmals antippen löst sie wieder.
+- **Schloss** neben der Prozentzahl: **Nur Zoom sperren** (verschieben geht noch) oder **Alles sperren** (nicht zoomen, nicht verschieben). **Frei** löst es wieder.
 - **Durchscheinen lassen:** Objekt antippen, im Menü ☰ „Durchscheinen lassen“.
 
 ## Schreiben und bedienen
@@ -41,8 +45,8 @@ Die Tafel sieht neu aus. Alles, was es vorher gab, ist noch da – deine Tafeln,
 | **Auswahl** | Element antippen: verschieben, vergrößern (⤡), drehen (↻). Zweimal antippen = bearbeiten. |
 | **↶ / ↷** | Rückgängig / Wiederholen (Strg+Z / Strg+Y). |
 | **Text** | auf die Tafel tippen und tippen. |
-| **Seiten** | ◀ ▶ blättern, **+** hängt eine Seite an. Seitenzahl mit der Farbpalette antippen: Hintergrund (kariert, liniert …). |
-| **Alles zeigen** (neben der Prozentzahl) | zeigt alles auf der Seite – falls du dich „verirrt“ hast. |
+| **Seiten** | **+** hängt eine Seite an. Seitenzahl antippen: ◀ ▶ blättern, Hintergrund (kariert, liniert …), alle Seiten. |
+| **Alles zeigen** (Seitenzahl antippen) | zeigt alles auf der Seite – falls du dich „verirrt“ hast. |
 
 **Formerkennung:** Einen Kreis, ein Dreieck oder eine Linie grob zeichnen und den Stift am Ende kurz still halten – die Form wird sauber.
 
@@ -61,7 +65,7 @@ Die Tafel sieht neu aus. Alles, was es vorher gab, ist noch da – deine Tafeln,
 - **Einfügen › Lernen und Heft › Mitschrift & Heft:** Vorlagen zum Hineinschreiben – **Cornell-Notizen** (Stichworte links, Notizen rechts, Zusammenfassung unten), **Hefteintrag** (Merke, Beispiel, Skizze), **Begriffe & Erklärungen**, **Mitschrift in Stichpunkten**, **Stundenplan**, **Lernplan für eine Klassenarbeit** (unter Lernen lernen; Kästchen antippen = erledigt), **Versuchsprotokoll**, **Lesetagebuch** und **Buchvorstellung**. Mit „✏️ Bearbeiten“ Thema und Anzahl der Zeilen ändern; beim Stundenplan lassen sich Fächer und Uhrzeiten auch eintippen. **Größer ziehen:** Vorlage antippen – am blauen **↔** rechts wird sie breiter (z. B. das Notizenfeld bei Cornell), am **↕** unten höher bzw. bekommt mehr Zeilen. Schrift und Linien bleiben dabei gleich groß. (⤡ an der Ecke vergrößert dagegen alles gleichmäßig.)
 - **🎓 Lernen lernen** (Einfügen): **Kompetenzraster** („Ich kann …“ – vorher/nachher 😊 😐 😟 antippen), **Lernzettel**, **Fehlerprotokoll**, **Lernkarten** (auch zum Umdrehen; Leitner-Kasten erklärt), **Lesemethode in 5 Schritten**, **Lerntagebuch** (Tag oder Woche), **Wochen-Lernzeitplan** – zum Hineinschreiben; ↔ ↕ an der Seite zieht sie breiter bzw. gibt mehr Zeilen.
 - **🗂 Vokabeltrainer** (Einfügen › Lernen und Heft): eigene Listen als Tabelle anlegen (Spalten z. B. Englisch | Deutsch – Überschriften änderbar; Enter springt ins nächste Feld, „＋ Zeile“ hängt eine an; eine Liste aus Word oder Excel lässt sich in die erste Zelle einfügen), dann üben – als **Karteikarten** (umdrehen, „gewusst“ / „noch nicht“) oder mit **Eintippen**. Richtung wählbar, auch gemischt. Was du nicht wusstest, kommt kurz danach noch einmal; am Ende kannst du nur die schwierigen Wörter wiederholen. Die Listen bleiben auf diesem Gerät.
-- **📒 Hausaufgabenheft** (an der Tafel unter **⋯ › Hausaufgaben und Notizen** und auf der Startseite oben rechts – die Zahl zeigt, wie viele Aufgaben offen sind, orange = bis morgen fällig): Fach, Aufgabe und „bis wann“ eintragen, Erledigtes abhaken, dazu ein Feld für **Notizen**. Beim Öffnen der Tafel (und alle 30 Minuten) erinnert sie an alles, was heute oder morgen fällig ist. Mit **🔔 Mitteilungen** kommt die Erinnerung zusätzlich als Mitteilung – aber nur, solange die Tafel geöffnet ist. Die Einträge bleiben nur auf diesem Gerät.
+- **📒 Hausaufgabenheft** (an der Tafel im Reiter **Hausaufgaben** am rechten Rand und auf der Startseite oben rechts – die Zahl zeigt, wie viele Aufgaben offen sind, orange = bis morgen fällig): Fach, Aufgabe und „bis wann“ eintragen, Erledigtes abhaken, dazu ein Feld für **Notizen**. Beim Öffnen der Tafel (und alle 30 Minuten) erinnert sie an alles, was heute oder morgen fällig ist. Mit **🔔 Mitteilungen** kommt die Erinnerung zusätzlich als Mitteilung – aber nur, solange die Tafel geöffnet ist. Die Einträge bleiben nur auf diesem Gerät.
 - **💼 Wirtschaft:** Die Bildtafeln sind leer – die Begriffe schreibst du selbst hinein.
 
 ## Belehrungen
@@ -80,7 +84,7 @@ Die Tafel sieht neu aus. Alles, was es vorher gab, ist noch da – deine Tafeln,
 ## Speichern
 
 - Die Tafel merkt sich deine Arbeit im Browser.
-- **☰ › Speichern** und **⋯ › Import und Export:** als Bild (PNG), PDF oder Tafel-Datei sichern – z. B. zum Abgeben bei deiner Lehrkraft.
+- **☰ › Speichern** und **Import / Export** (oben rechts, Kästchen mit Pfeil): als Bild (PNG), PDF oder Tafel-Datei sichern – z. B. zum Abgeben bei deiner Lehrkraft.
 - Achtung: Wer im Browser die Website-Daten löscht, löscht auch die gespeicherten Tafeln, Hausaufgaben, Notizen und Vokabeln.
 - **💾 Sicherung** (Startseite oben rechts): **Jetzt sichern** packt alles in eine Datei – am iPad beim Teilen „In Dateien sichern“ wählen, am besten in **iCloud Drive**. **Wiederherstellen** holt alles zurück, auch auf ein neues Gerät; dabei wird nichts überschrieben. Ein **!** am Knopf und ein Hinweis erinnern, wenn die letzte Sicherung länger als eine Woche her ist.
 - **An einem anderen Gerät weiterarbeiten (IServ):** eine Tafel über **📤 Speichern unter**, alles (Tafeln, Notizen, Einstellungen, Hausaufgaben, Vokabeln) über **💾 Sicherung › Jetzt sichern** – beim Teilen **IServ** wählen (Eigene Dateien). Am anderen Gerät: **📂 Tafel-Datei öffnen** bzw. **💾 Sicherung › 📥 Wiederherstellen**. Dabei wird nichts überschrieben, Fehlendes kommt dazu.

@@ -24,7 +24,7 @@
   // 📏 Bemaßung-Tabelle: Spalte „verdeckt“ (Auge) und die Zeilen ohne Anzeige entfernen
   document.head.append(Object.assign(document.createElement('style'), { textContent:
     '.schueler .bm-tab { grid-template-columns: minmax(0, 1fr) 54px; } .schueler .bm-tab > :nth-child(3n) { display: none; }' }));
-  const WEG = /Seitenlängen|Umfang|Fläche|Winkelart|Rechnung|Ergebnis/;
+  const WEG = /Seitenlängen|Umfang|Fläche|Winkelart|Rechnung|Ergebnis|Höhe h/;
   nachDemZeichnen.push(() => document.querySelectorAll('.bm-tab .bm-name').forEach(n => {
     if (!n.classList.contains('bm-gesamt') && WEG.test(n.textContent) && !n.textContent.includes('☑')) { /* ☑ Umfang u / Flächeninhalt A = welche Formel im Kasten steht – bleibt */ n.nextElementSibling && n.nextElementSibling.nextElementSibling && n.nextElementSibling.nextElementSibling.remove(); n.nextElementSibling && n.nextElementSibling.remove(); n.remove(); } }));
 
