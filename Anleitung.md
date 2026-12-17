@@ -13,7 +13,7 @@ Die Tafel sieht neu aus. Alles, was es vorher gab, ist noch da – deine Tafeln,
 - **Dock:** Leiste unten in der Mitte.
 - **Randleiste:** Leiste am Rand, auf der anderen Seite alle Seiten als kleine Bilder.
 
-**Umschalten:** auf der Startseite oben rechts oder an der Tafel über **⋯ › Bedienung**.
+**Umschalten:** an der Tafel über **⋯ › Bedienung**.
 
 | Das suchst du | Da ist es jetzt |
 |---|---|
@@ -25,7 +25,7 @@ Die Tafel sieht neu aus. Alles, was es vorher gab, ist noch da – deine Tafeln,
 | Blättern, Hintergrund (kariert, liniert …), alle Seiten | Seitenzahl unten links antippen – eine Leiste öffnet sich |
 | Speichern | **☰** oben links |
 | Import / Export (als Bild, PDF, Datei) | **Import / Export** oben rechts (Kästchen mit Pfeil) |
-| Video und Aufnahme | **▶ Präsentieren** oben rechts |
+| Video und Aufnahme | eigener Knopf **Video** oben rechts, neben Präsentieren |
 | Hausaufgaben und Notizen | Reiter **Hausaufgaben** am rechten Rand |
 | Vollbild | eigener Knopf oben rechts (neben ⋯) |
 | Einstellungen, Hilfe | **⋯** oben rechts |
