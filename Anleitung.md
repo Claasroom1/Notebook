@@ -40,6 +40,7 @@ Die Tafel sieht neu aus. Alles, was es vorher gab, ist noch da – deine Tafeln,
 | Was | So geht's |
 |---|---|
 | **Stift** | schreibt. Farbe und Stärke stehen im Feld neben der Leiste, auch Feder, Textmarker und Effekte. |
+| **Stift in Vorlagen** | kurz antippen bedient kleine Knöpfe (↻ umdrehen, 😊 😐 😟, Häkchen). Lernkarten umdrehen: jede Seite behält ihre eigene Schrift. |
 | **Finger** | verschiebt die Tafel, zwei Finger zoomen. Ein Element mit dem Finger ziehen = verschieben. |
 | **Schwamm** | wischt Stellen weg. |
 | **Auswahl** | Element antippen: verschieben, vergrößern (⤡), drehen (↻). Zweimal antippen = bearbeiten. |
