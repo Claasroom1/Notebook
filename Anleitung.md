@@ -19,6 +19,7 @@ Die Tafel sieht neu aus. Alles, was es vorher gab, ist noch da – deine Tafeln,
 |---|---|
 | Farbe, Stärke, Feder, Textmarker | im Feld neben der Leiste (Stift nochmals antippen blendet es aus und ein) |
 | Vorlagen, Erklärungen, Aufgaben | **Einfügen** – links die Fächer, oben die Suche |
+| Claasmath (Mathe Kl. 5/6) | Knopf oben rechts neben dem Labor oder **Einfügen › Mathe** – öffnet die eigene Seite in einem neuen Fenster |
 | Lineal, Geodreieck, Winkelmesser, Zirkel | **Messen** |
 | Timer, Würfel, Namen ziehen, Glücksrad … | **Klasse** |
 | Seite löschen, duplizieren, umsortieren | Dock: Pfeil im Seitenfeld · Randleiste: Seitenleiste antippen, sie wird groß |
@@ -91,6 +92,12 @@ Die Tafel sieht neu aus. Alles, was es vorher gab, ist noch da – deine Tafeln,
 ## Üben
 
 - **Aufgaben** (Einfügen › Fach › Aufgaben): fertige Aufgaben zum Üben. Die Lösung ist verdeckt – erst rechnen, dann **„? Lösung“** antippen und vergleichen.
+- **📐 Neue Mathe-Aufgaben für Klasse 5/6** (Einfügen › Mathe › Aufgaben, je Thema ★ bis ★★★):
+  - **Geometrie mit Bild:** Strecke/Strahl/Gerade, Messen, Senkrechte, Parallele, Abstand, Koordinatensystem, Symmetrieachsen, Spiegelbild, Rechteck
+  - **Körper mit Bild:** Ecken/Kanten/Flächen, Würfelnetze, Würfelgebäude, Volumen, Oberfläche
+  - **Brüche:** Bruch am Bild, gemischte Zahlen, Rechnen mit gemischten Zahlen, Erweitern und Hauptnenner, Bruchteile in kleinere Einheiten, Ordnen
+  - **Zahlen:** fehlende Ziffern, mehrere Zahlen addieren, Einmaleins mit Platzhalter, Umkehraufgaben, Überschlagen, Teilerpaare, Rechenregeln ohne negative Zahlen
+  - **Messen und Zeichnen:** Die Bilder haben den Maßstab der Tafel, Lineal und Geodreieck zeigen also die richtigen Zentimeter. Bild deshalb nicht größer oder kleiner ziehen, sondern die Tafel zoomen. „? Lösung“ antippen zeigt das Ergebnis oder die fertige Zeichnung. Bei Aufgaben mit Bild kommen höchstens 8 auf einmal.
 - **🎲 Übungen** (Einfügen): Kärtchen sortieren, Zuordnen, Lückentext, Memory … mit **Prüfen**.
 
 ## Speichern
