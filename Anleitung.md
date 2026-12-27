@@ -84,6 +84,10 @@ Die Tafel sieht neu aus. Alles, was es vorher gab, ist noch da – deine Tafeln,
 - **📒 Hausaufgabenheft** (an der Tafel im Reiter **Hausaufgaben** am rechten Rand und auf der Startseite oben rechts – die Zahl zeigt, wie viele Aufgaben offen sind, orange = bis morgen fällig): Fach, Aufgabe und „bis wann“ eintragen, Erledigtes abhaken, dazu ein Feld für **Notizen**. Beim Öffnen der Tafel (und alle 30 Minuten) erinnert sie an alles, was heute oder morgen fällig ist. Mit **🔔 Mitteilungen** kommt die Erinnerung zusätzlich als Mitteilung – aber nur, solange die Tafel geöffnet ist. Die Einträge bleiben nur auf diesem Gerät.
 - **💼 Wirtschaft:** Die Bildtafeln sind leer – die Begriffe schreibst du selbst hinein.
 - **🧩 Tafelbilder** (Einfügen, je Fach): Übersichten, Kreisläufe, Zeitleisten und Tabellen zu vielen Themen. Überschriften stehen schon da, in die gestrichelten Felder mit ✏ schreibst du selbst hinein. Leere Formen für eigene Ideen: Einfügen › Struktur, Diagramme.
+  - **🖨 Arbeitsblatt A4** (☰ am Tafelbild): das leere Tafelbild auf einem Blatt zum Ausdrucken.
+- **🧮 Sachaufgabe mit Skizze** (Einfügen › Mathe): zehn Themen mit Skizze und Rechenweg-Kästchen. ★ bis ★★★ antippen, „Neue Zahlen“ würfelt.
+- **🗺 Stadtplan** (Einfügen › Sprachen, Englisch oder Deutsch): Ort antippen = neues Ziel, Weg mit dem Stift einzeichnen, „Wörter“ blendet wichtige Ausdrücke ein.
+- **💶 Geld im Alltag** (Einfügen › Wirtschaft): Gehaltsabrechnung, Rechnung, Handyvertrag, Ratenkauf und eine Online-Überweisung zum Üben. Die Bank ist erfunden, es wird nichts gesendet.
 
 ## Belehrungen
 
