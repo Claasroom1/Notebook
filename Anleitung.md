@@ -85,9 +85,10 @@ Die Tafel sieht neu aus. Alles, was es vorher gab, ist noch da – deine Tafeln,
 - **💼 Wirtschaft:** Die Bildtafeln sind leer – die Begriffe schreibst du selbst hinein.
 - **🧩 Tafelbilder** (Einfügen, je Fach): Übersichten, Kreisläufe, Zeitleisten und Tabellen zu vielen Themen. Überschriften stehen schon da, in die gestrichelten Felder mit ✏ schreibst du selbst hinein. Leere Formen für eigene Ideen: Einfügen › Struktur, Diagramme.
   - **🖨 Arbeitsblatt A4** (☰ am Tafelbild): das leere Tafelbild auf einem Blatt zum Ausdrucken.
-- **🧮 Sachaufgabe mit Skizze** (Einfügen › Mathe): zehn Themen mit Skizze und Rechenweg-Kästchen. ★ bis ★★★ antippen, „Neue Zahlen“ würfelt.
-- **🗺 Stadtplan** (Einfügen › Sprachen, Englisch oder Deutsch): Ort antippen = neues Ziel, Weg mit dem Stift einzeichnen, „Wörter“ blendet wichtige Ausdrücke ein.
-- **💶 Geld im Alltag** (Einfügen › Wirtschaft): Gehaltsabrechnung, Rechnung, Handyvertrag, Ratenkauf und eine Online-Überweisung zum Üben. Die Bank ist erfunden, es wird nichts gesendet.
+- **Vorlagen und Aufgaben sind getrennt** (Einfügen › Fach): Vorlagen sind zum Ausfüllen, unter „Aufgaben“ stehen fertige Aufgaben – in Mathe, Sprachen, NaWi und Wirtschaft. „Achsensymmetrie üben“ liegt unter Mathe › Aufgaben.
+- **🧮 Sachaufgaben mit Skizze** (Einfügen › Mathe › Aufgaben): zehn Themen mit Skizze und Rechenweg-Kästchen. ★ bis ★★★ antippen, „Neue Zahlen“ würfelt. Der Knopf „+ – · :“ wählt die Rechenart: Plus, Minus, Mal, Geteilt (je drei Aufgaben mit einem Schritt) oder gemischt.
+- **🗺 Stadtplan** (Einfügen › Sprachen › Aufgaben, Englisch oder Deutsch): Ort antippen = neues Ziel, Weg mit dem Stift einzeichnen, „Wörter“ blendet wichtige Ausdrücke ein.
+- **💶 Geld im Alltag** (Einfügen › Wirtschaft › Aufgaben): Gehaltsabrechnung, Rechnung, Handyvertrag, Ratenkauf und eine Online-Überweisung zum Üben. Die Bank ist erfunden, es wird nichts gesendet.
 
 ## Belehrungen
 
