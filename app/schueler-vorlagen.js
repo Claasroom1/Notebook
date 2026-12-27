@@ -24,10 +24,10 @@ for (const k of ['wi_maslow', 'wi_bedarf', 'wi_gueter', 'wi_prinzip', 'wi_kreisl
 // Nur die Überschrift bleibt, alle übrigen Texte sind zarte Linien zum Hineinschreiben. Aufdecken gibt es nicht (Lösung = Sache der Lehrkraft).
 for (const k of Object.keys(B)) {
   const Bk = B[k]; if (!Bk || !Bk.__gen || typeof Bk.gen !== 'function') continue; /* __gen = von erarbeiten.js eingerichtet */
-  if (/^be_/.test(k)) continue; /* 🦺 Belehrungen: Schülerinnen und Schüler sehen sie vollständig (zum Nachlesen, man kann darauf verweisen) */
-  const g0 = Bk.gen; Bk.gen = (d, P) => g0({ ...d, erarbeiten: true, offen: [] }, P);
+  if (/^be_|^kl_streit$/.test(k)) continue; /* 🦺 Belehrungen: Schülerinnen und Schüler sehen sie vollständig (zum Nachlesen, man kann darauf verweisen) */
+  const g0 = Bk.gen; Bk.gen = (d, P) => g0({ ...d, erarbeiten: true, offen: [], auf: [] }, P); /* auf = geprüfte Zeilen bei den Teilbarkeitsregeln */
   const t0 = Bk.tippen; Bk.tippen = (o, id) => (/^t\d+$/.test(id) ? undefined : (t0 && t0(o, id)));
-  const s0 = Bk.schnell; Bk.schnell = d => (typeof s0 === 'function' ? s0(d) : (s0 || [])).filter(q => !(q && /Erarbeiten|aufdecken|verdecken|Texte|Zahlen anpassen/i.test(q.l || '')));
+  const s0 = Bk.schnell; Bk.schnell = d => (typeof s0 === 'function' ? s0(d) : (s0 || [])).filter(q => !(q && (/Erarbeiten|aufdecken|verdecken|Texte|Zahlen anpassen/i.test(q.l || '') || (/^(ma_einheiten|ma_vierecke|ma_winkel|ma_teilbar|ge_gradnetz|it_werkzeuge?)$/.test(k) && /ein\/aus/.test(q.l || '')))));
 }
 
 // Einfügen: Kategorie „📋 Stunde & Rückmeldung“ heißt hier „📝 Mitschrift & Lernen“ (ältere Fassung – die Kategorie gibt es inzwischen nicht mehr)
