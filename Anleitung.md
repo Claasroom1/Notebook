@@ -23,7 +23,8 @@ Die Tafel sieht neu aus. Alles, was es vorher gab, ist noch da – deine Tafeln,
 | Lineal, Geodreieck, Winkelmesser, Zirkel | **Messen** |
 | Timer, Würfel, Namen ziehen, Glücksrad … | **Klasse** (mit **–** wird der Timer klein und zeigt nur noch die Restzeit) |
 | Seite löschen, duplizieren, umsortieren | Dock: Pfeil im Seitenfeld · Randleiste: Seitenleiste antippen, sie wird groß |
-| Blättern, Hintergrund (kariert, liniert …), alle Seiten | Seitenzahl unten links antippen – eine Leiste öffnet sich |
+| Blättern, alle Seiten, „Alles zeigen“ | Seitenzahl unten links antippen – die Liste aller Seiten öffnet sich |
+| Hintergrund (kariert, liniert …) | Farbpalette neben der Seitenzahl antippen |
 | Speichern | **☰** oben links |
 | Import / Export (als Bild, PDF, Datei) | **Import / Export** oben rechts (Kästchen mit Pfeil) |
 | Video und Aufnahme | eigener Knopf **Video** oben rechts, neben Präsentieren |
@@ -47,7 +48,7 @@ Die Tafel sieht neu aus. Alles, was es vorher gab, ist noch da – deine Tafeln,
 | **Auswahl** | Element antippen: verschieben, vergrößern (⤡), drehen (↻). Zweimal antippen = bearbeiten. |
 | **↶ / ↷** | Rückgängig / Wiederholen (Strg+Z / Strg+Y). |
 | **Text** | auf die Tafel tippen und tippen. |
-| **Seiten** | **+** hängt eine Seite an. Seitenzahl antippen: ◀ ▶ blättern, Hintergrund (kariert, liniert …), alle Seiten. |
+| **Seiten** | **+** hängt eine Seite an. Seitenzahl antippen: alle Seiten und blättern. Farbpalette daneben: Hintergrund (kariert, liniert …). |
 | **Alles zeigen** (Seitenzahl antippen) | zeigt alles auf der Seite – falls du dich „verirrt“ hast. |
 
 **Formerkennung:** Einen Kreis, ein Dreieck oder eine Linie grob zeichnen und den Stift am Ende kurz still halten – die Form wird sauber.
