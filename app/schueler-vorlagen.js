@@ -25,10 +25,17 @@ for (const k of ['wi_maslow', 'wi_bedarf', 'wi_gueter', 'wi_prinzip', 'wi_kreisl
 for (const k of Object.keys(B)) {
   const Bk = B[k]; if (!Bk || !Bk.__gen || typeof Bk.gen !== 'function') continue; /* __gen = von erarbeiten.js eingerichtet */
   if (/^be_|^kl_streit$/.test(k)) continue; /* 🦺 Belehrungen: Schülerinnen und Schüler sehen sie vollständig (zum Nachlesen, man kann darauf verweisen) */
+  if (/^ma_(einheiten|teilbar)$/.test(k)) { /* Aufgabe bleibt lesbar, Ergebnis, Umrechnungszahlen und Regeln trägt man selbst ein; Aufdecken gibt es nicht */
+    const g1 = Bk.__gen, t1 = Bk.tippen, s1 = Bk.schnell; Bk.gen = (d, P) => g1({ ...d, erarbeiten: false, ergebnis: false, faktoren: false, regeln: false, auf: [] }, P);
+    Bk.tippen = (o, id) => (/^(erg|l_alle|talle|[pt]\d+)$/.test(id) ? undefined : t1(o, id)); Bk.schnell = d => s1({ ...d, erarbeiten: false }).filter(q => !/Erarbeiten|decken|ein\/aus/i.test(q.l || '')); continue;
+  }
   const g0 = Bk.gen; Bk.gen = (d, P) => g0({ ...d, erarbeiten: true, offen: [], auf: [] }, P); /* auf = geprüfte Zeilen bei den Teilbarkeitsregeln */
   const t0 = Bk.tippen; Bk.tippen = (o, id) => (/^t\d+$/.test(id) ? undefined : (t0 && t0(o, id)));
   const s0 = Bk.schnell; Bk.schnell = d => (typeof s0 === 'function' ? s0(d) : (s0 || [])).filter(q => !(q && (/Erarbeiten|aufdecken|verdecken|Texte|Zahlen anpassen/i.test(q.l || '') || (/^(ma_einheiten|ma_vierecke|ma_winkel|ma_teilbar|ge_gradnetz|it_werkzeuge?)$/.test(k) && /ein\/aus/.test(q.l || '')))));
 }
+
+// Zahlenmauer: Lösungen gibt es hier nicht (Leiste und Menü)
+{ const Z = B.zahlenmauer, s = Z.schnell, t = Z.teil; Z.schnell = d => (typeof s === 'function' ? s(d) : s).filter(q => !/Lösung|Verdecken/.test(q.l || '')); Z.teil = (d, id) => t(d, id).filter(q => !/Ergebnis/.test(q.l || '')); }
 
 // Einfügen: Kategorie „📋 Stunde & Rückmeldung“ heißt hier „📝 Mitschrift & Lernen“ (ältere Fassung – die Kategorie gibt es inzwischen nicht mehr)
 nachDemZeichnen.push(() => {
